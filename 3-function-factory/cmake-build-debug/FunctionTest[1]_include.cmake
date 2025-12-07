@@ -1,0 +1,5 @@
+if(EXISTS "/Users/eremanikita/Documents/cpp7/3-function-factory/cmake-build-debug/FunctionTest[1]_tests.cmake")
+  include("/Users/eremanikita/Documents/cpp7/3-function-factory/cmake-build-debug/FunctionTest[1]_tests.cmake")
+else()
+  add_test(FunctionTest_NOT_BUILT FunctionTest_NOT_BUILT)
+endif()
